@@ -1,0 +1,15 @@
+{
+  "attributes": [
+    {
+      "trait_type": "Raza",
+      "value": "Español auténtico"
+    },
+    {
+      "trait_type": "Superpoder",
+      "value": "Resolver casos policiales"
+    }
+  ],
+  "description": "Torrente PRESIDENTE",
+  "image": "ipfs://bafkreib465h6ogsaa2ydz6vw5f3yxzrd52ataldxmrwpephpfaukuv7tii",
+  "name": "Torrente"
+}
